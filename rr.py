@@ -1,7 +1,7 @@
 # rr.py
 # Round Robin (RR) - Preemptive Time-Sliced CPU Scheduling
 
-from utils import copy_processes, calculate_metrics
+from utils import copy_processes, calculate_metrics, merge_timeline
 
 
 def run_rr(processes, quantum):
@@ -81,6 +81,6 @@ def run_rr(processes, quantum):
         "algorithm": f"Round Robin (Quantum = {quantum})",
         "results": results,
         "averages": averages,
-        "timeline": timeline,
+        "timeline": merge_timeline(timeline),
         "trace": trace_log
     }
