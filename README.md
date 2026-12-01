@@ -133,4 +133,7 @@ Each algorithm module exposes a `run_*` function that takes the process list and
 - Times are whole numbers only.
 - Priority scheduling is not included.
 - Context-switch overhead is not simulated.
+- The Gantt chart merges back-to-back blocks of the same process, so a process that keeps
+  the CPU across consecutive time slices appears as one block. The Round Robin trace
+  still lists every slice.
 
